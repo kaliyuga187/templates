@@ -63,6 +63,6 @@
     }
   },
   "devDependencies": {
-    "react-server-dom-webpack": "~19.0.3"
+    "react-server-dom-webpack": "~19.0.6"
   }
 }
